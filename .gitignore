@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entornos locales
+.venv/
+venv/
+env/
+.env
+
+# Datasets generados
+data/dataset/
+data/data_matlab/
+
+# Checkpoints y modelos entrenados
+data/batchtopK/
+data/matryoshka/
+data/p-annealing/
+data/pesos_bias/
+*.pt
+*.pth
+*.mat
+
+# Archivos temporales / resultados
+results/
+outputs/
+*.log
+*.err.log
+
+# Sistema
+.DS_Store
+Thumbs.db
